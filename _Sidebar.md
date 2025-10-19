@@ -1,5 +1,5 @@
 * [Home](Home)
-* &nbsp;
+&nbsp;
 * [Visão Geral do Projeto](Visão-Geral-do-Projeto)
-* &nbsp;
+&nbsp;
 * [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
