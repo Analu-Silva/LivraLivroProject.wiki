@@ -12,6 +12,8 @@ O sistema deve apresentar tempos de resposta e desempenho adequados para garanti
 
 - **Benchmark de desempenho:** Durante os testes de carga, o sistema deve manter o tempo de resposta dentro do limite estabelecido, sem quedas de serviço.
 
+---
+
 ### 🔒 **Segurança**
 
 A segurança dos dados e das operações dos usuários é prioridade. As seguintes medidas devem ser implementadas:
@@ -22,6 +24,8 @@ A segurança dos dados e das operações dos usuários é prioridade. As seguint
 
 - **Autenticação:** O login poderá ser realizado com credenciais próprias ou via Google/Facebook, garantindo métodos seguros de acesso (TR16).
 
+---
+
 ### 🧱 **Escalabilidade**
 
 O sistema foi projetado para lidar com aumento gradual de carga e usuários.
@@ -31,6 +35,8 @@ O sistema foi projetado para lidar com aumento gradual de carga e usuários.
 - O backend deve ser modular, facilitando o balanceamento de carga e a adição de novos serviços futuramente.
 
 - As rotas e endpoints devem seguir boas práticas RESTful para otimizar desempenho e manutenção.
+
+---
 
 ### 💡 **Usabilidade**
 
@@ -53,5 +59,3 @@ A experiência do usuário é otimizada através de um design responsivo e intui
 | TR10 | Não Funcional | Suportar 150 usuários simultâneos | Média | Sistema estável com carga de 150 conexões |
 | TR11 | Não Funcional | Responsivo para mobile | Alta | Layout adaptado a telas pequenas |
 | TR12 | Não Funcional | Bloqueio de conteúdo explícito | Alta | Conteúdo bloqueado para menores de 12 anos |
-
-
