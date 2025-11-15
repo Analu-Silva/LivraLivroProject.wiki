@@ -28,7 +28,7 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 - O discovery-service é responsável pelo registro dos microsserviços utilizando o Eureka
 
-- O Gateway-service é responsável pela permissão do usuário para ou não rotas protegidas e o redirecionamento para o microsseriço desejado
+- O gateway-service é responsável pela permissão do usuário para ou não rotas protegidas e o redirecionamento para o microsseriço desejado
 
 - O config-service é responsável pela centralização de configurações
 
@@ -44,10 +44,97 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 - O order-service é responsável pelo registro dos pedidos já finalizados
 
+---
+
 ### 🚪 **Endpoints**
-- 
+
+#### 🪪 Auth-service
+
+Cadastro:
+
+- http://localhost:8765/auth/signup (POST)
+  - Campos: name, email, password, phoneNumber, cpf e dateOfBirth
+
+Login:
+
+- http://localhost:8765/auth/signin (POST)
+  - Campos: email e password
+
+Atualiza credenciais:
+
+- http://localhost:8765/ws/auth/credentials/{id usuário} (PATCH)
+  - Campos: email e/ou password
+
+Retorna email: 
+
+- http://localhost:8765/ws/auth/{id usuário} (GET)
+
+Deleta conta: 
+
+- http://localhost:8765/ws/auth/deleteAccount/{id usuário} (DELETE)
+
+#### 👤 User-service
+
+Cadastra endereço:
+
+- http://localhost:8765/ws/profile/{id usuário}/address (POST)
+  - Campos: cep, city, state, neighborhood(bairro), street, streetNumber(número da casa), complement
+
+Atualiza endereço:
+
+- http://localhost:8765/ws/profile/{id usuário}/address (PATCH)
+  - Campos: cep e/ou city e/ou state e/ou neighborhood(bairro) e/ou street e/ou streetNumber(número da casa) e/ou complement
+
+Retorna endereço:
+
+- http://localhost:8765/ws/profile/{id usuário}/address (GET)
+
+---
+
+Atualiza (algumas) informações do cadastro:
+
+- http://localhost:8765/ws/profile/{id usuário}/info (PATCH)
+  - Campos: name e/ou phoneNumber e/ou dateOfBirth
+
+Retorna (algumas) informações do cadastro:
+
+- http://localhost:8765/ws/profile/{id usuário}/info (GET)
+
+---
+
+Cadastra Detalhes (informações do perfil):
+
+- http://localhost:8765/ws/profile/{id usuário}/details (POST)
+  - Campos: userImageUrl, userGenreId, description
+
+Atualiza Detalhes (informações do perfil):
+
+- http://localhost:8765/ws/profile/{id usuário}/details (PATCH)
+  - Campos: userImageUrl e/ou userGenreId e/ou description
+
+Retorna Detalhes (informações do perfil):
+
+- http://localhost:8765/ws/profile/{id usuário}/details (GET)
+
+---
+
+Retorna lista de vendedores:
+
+- http://localhost:8765/profile/sellers (GET)
+
+#### 📚 Book-service
+
+#### 🪙 Currency-service 
+
+#### 🎁 Wishlist-service (Sua parte Pedro)
+
+#### 🛒 Cart-service (Sua parte Pedro)
+
+#### 🧾 Order-service
+--- 
 
 ### 🔍 **Detalhamento**
 
+---
 
 ### 🛡️ **Restrições**
