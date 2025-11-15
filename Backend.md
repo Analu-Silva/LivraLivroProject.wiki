@@ -178,7 +178,7 @@ Deleta Livro:
 Cadastra pedidos:
   - http://localhost:8765/ws/orders (POST) 
     - Campo: items
-    - OBS: dentro de items tem um array de objetos e cada objeto é um livro no pedido
+    - OBS: dentro de items tem um array de objetos e cada objeto é o bookId e a quantidade
     - Subcampos (campos dentro do objeto): bookId e quantity
 
 Retorna pedidos de um usuário: 
