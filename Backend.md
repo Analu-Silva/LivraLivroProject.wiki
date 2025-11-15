@@ -134,7 +134,7 @@ Cadastra livro:
 
   - Campos:imagesUrl, title, price, currency, numberOfPages, genresId, bookConditionId, numberOfYears, isbn, bookLanguageId, publisher, stock, author, description
 
-    OBS: imagesUrl é um array de strings e genresId é um array de números
+    **OBS:** imagesUrl é um array de strings e genresId é um array de números
 
 Atualiza livro:
 
@@ -142,7 +142,7 @@ Atualiza livro:
 
   - Campos:imagesUrl e/ou title e/ou price e/ou currency e/ou numberOfPages e/ou genresId e/ou bookConditionId e/ou numberOfYears e/ou isbn e/ou bookLanguageId e/ou publisher e/ou stock e/ou author e/ou description
 
-    OBS: imagesUrl é um array de strings e genresId é um array de números
+    **OBS:** imagesUrl é um array de strings e genresId é um array de números
 
 ---
 
@@ -158,7 +158,7 @@ Retorna lista de livros por ordem de preço:
 
 - http://localhost:8765/books/BRL?currency={USD,BRL...}&sort=price,desc(ou-asc) (GET)
 
-  OBS: Não é possível ordenar os livros independentemente da moeda, então vai ordenar em ordem de/crescente valores de uma moeda específica e não de todas as moedas
+  **OBS:** Não é possível ordenar os livros independentemente da moeda, então vai ordenar em ordem de/crescente valores de uma moeda específica e não de todas as moedas
 
 Retorna lista de livros por gênero literário:
 
@@ -172,7 +172,7 @@ Pesquisa o nome do livro:
 
 - http://localhost:8765/books/BRL?search={título-pesquisa} (GET)
 
-  OBS: Pode ser só uma parte do título do livro que funciona
+  **OBS:** Pode ser só uma parte do título do livro que funciona
 
 Retorna informações do livro por id (mas não tem conversão de moeda):
 
@@ -204,7 +204,7 @@ Cadastra pedidos:
 
 - http://localhost:8765/ws/orders (POST)
   - Campo: items
-  - OBS: dentro de items tem um array de objetos e cada objeto é o bookId e a quantidade
+  - **OBS:** dentro de items tem um array de objetos e cada objeto é o bookId e a quantidade
   - Subcampos (campos dentro do objeto): bookId e quantity
 
 Retorna pedidos de um usuário:
