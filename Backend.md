@@ -73,6 +73,8 @@ Deleta conta:
 
 - http://localhost:8765/ws/auth/deleteAccount/{id usuário} (DELETE)
 
+&nbsp;
+
 #### 👤 User-service
 
 Cadastra endereço:
@@ -122,13 +124,23 @@ Retorna lista de vendedores:
 
 - http://localhost:8765/profile/sellers (GET)
 
+&nbsp;
+
 #### 📚 Book-service
+
+&nbsp;
 
 #### 🪙 Currency-service 
 
+&nbsp;
+
 #### 🎁 Wishlist-service (Sua parte Pedro)
 
+&nbsp;
+
 #### 🛒 Cart-service (Sua parte Pedro)
+
+&nbsp;
 
 #### 🧾 Order-service
 --- 
