@@ -224,7 +224,7 @@ Retorna pedidos de um usuário:
 
 ### 🛡️ **Restrições**
 
-**OBS:** Nos endpoint patch não há necessidade de passar todos os parâmetros, apenas os que forem necessários para a mudança. Ao contrário do método POST, que via de regra os campos são obrigatórios. Os campos que não são obrigatório nem mesmo no POST, serão sinalizados
+**OBS:** Nos endpoint patch não há necessidade de passar todos os parâmetros, apenas os que forem necessários para a mudança. Ao contrário do método POST, que via de regra os campos são obrigatórios. Os campos que não são obrigatórios nem mesmo no POST, serão sinalizados
 
 #### 🪪 Auth-service
 
