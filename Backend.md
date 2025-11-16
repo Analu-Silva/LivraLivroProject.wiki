@@ -162,8 +162,12 @@ Deleta Livro:
 
 #### 🪙 Currency-service
 
+**OBS:** Esse endpoint não vai ser utilizado fora da API, mas poderia
+ 
 Converte valor de uma moeda para a outra:
 - http://localhost:8765/currency/{valor}/{source}/{target} (GET)
+
+&nbsp;
 
 #### 🎁 Wishlist-service (Sua parte Pedro)
 
@@ -190,8 +194,129 @@ Retorna pedidos de um usuário:
 
 ### 🔍 **Detalhamento**
 
+#### 🪪 Auth-service
 
+&nbsp;
+
+#### 👤 User-service
+
+&nbsp;
+
+#### 📚 Book-service
+
+&nbsp;
+
+#### 🪙 Currency-service
+
+&nbsp;
+
+#### 🎁 Wishlist-service (Sua parte Pedro)
+
+&nbsp;
+
+#### 🛒 Cart-service (Sua parte Pedro)
+
+&nbsp;
+
+#### 🧾 Order-service
 
 ---
 
 ### 🛡️ **Restrições**
+
+**OBS:** Nos endpoint patch não há necessidade de passar todos os parâmetros, apenas os que forem necessários para a mudança. Ao contrário do método POST, que via de regra os campos são obrigatórios. Os campos que não são obrigatório nem mesmo no POST, serão sinalizados
+
+#### 🪪 Auth-service
+
+- email: Tamanho máximo de 254 caracteres. Tem q ser um e-mail válido pela regex do @Email do spring validation e outra regex para o e-mail. Além disso, não é possível que mais de um usuário tenha o mesmo e-mail
+
+- password: Tamanho mínimo de oito caracteres e máximo de 256 caracteres. Além de ser uma senha válida pelo regex que obriga a ter uma senha como uma letra maiúscula, uma letra minúscula, um dígito, um caracter especial e no mínimo oito caracteres.
+
+&nbsp;
+
+#### 👤 User-service
+
+- name: Tamanho mínimo de três caracteres e máximo de 255 caracteres
+
+- cpf: Tamanho fixo de 11 dígitos. É utilizado uma regex para o cpf e, mais importante, é válida matematicamente por um algoritmo. Além disso, não é possível que mais de um usuário tenha o mesmo cpf
+
+- phoneNumber: Tamanho fixo de 11 dígitos
+
+- dateOfBirth: A idade do usuário não pode ultrapassar 120 anos
+
+- userImageUrl: Tamanho máximo da url de 2048 caracteres (Não é obrigatório)
+
+- userGenreId: Um, dois e três são os únicos valores suportados (Não é obrigatório)
+
+- description: Tamanho máximo de 255 caracteres (Não é obrigatório)
+
+- cep: Tamanho fixo de oito dígitos
+
+- city: Tamanho mínimo de três caracteres e máximo de 36 caracteres
+
+- state: Tamanho fixo de dois caracteres
+
+- neighborhood: Tamanho máximo de 60 caracteres
+
+- street: Tamanho máximo de 72 caracteres
+
+- streetNumber: Tamanho máximo de 20 caracteres
+
+- complement: Tamanho máximo de 255 caracteres
+
+&nbsp;
+
+#### 📚 Book-service
+
+- imagesUrl: Tamanho mínimo de uma url para imagem e tamanho máximo de cinco urls de imagem
+
+- title: Tamanho máximo de 255 caracteres
+
+- price: Valor mínimo de 10 e valor máximo de 50000 (a depender da moeda), além de ter no máximo duas casas decimais
+
+- currency: Tamanho fixo de três caracteres
+
+- numberOfPages: Número mínimo de 20 páginas e máximo de 10000 páginas
+
+- genresId: Array de valores, sendo necessário no mínimo um gênero literário e no máximo cinco gêneros literários (itens do array). Dentro da lista os valores suportados são de um a 16 
+
+- bookConditionId: Um e dois são os únicos valores suportados
+
+- numberOfYears: Número mínimo de zero anos e número máximo de 120 anos
+
+- isbn: Tamanho fixo de 13 dígitos
+
+- bookLanguage: Um, dois e três são os únicos valores suportados
+
+- publisher: Tamanho máximo de 255 caracteres
+
+- stock: Valor mínimo de um e máximo de 100
+
+- author: Tamanho máximo de 255 caracteres
+
+- description: Tamanho máximo de 2000 caracteres
+
+&nbsp;
+
+#### 🪙 Currency-service
+
+- Tipos de moedas devem estar presentes na cotação do Banco Central ou estarem entre conversões disponíveis no banco de dados 
+
+&nbsp;
+
+#### 🎁 Wishlist-service (Sua parte Pedro)
+
+&nbsp;
+
+#### 🛒 Cart-service (Sua parte Pedro)
+
+&nbsp;
+
+#### 🧾 Order-service
+
+- items: É necessário ter ao menos um item para fazer o pedido
+
+  - bookId: É obrigatório o bookId
+  - quantity: Valor mínimo de um e valor máximo de 50
+
+- paymentMethodId: Um, dois e três são os únicos números suportados
