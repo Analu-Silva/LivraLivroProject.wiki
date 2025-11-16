@@ -268,7 +268,7 @@ Retorna pedidos de um usuário:
 
 #### 📚 Book-service
 
-- imagesUrl: Tamanho mínimo de uma url para imagem e tamanho máximo de cinco urls de imagem
+- imagesUrl: Tamanho mínimo de uma url para imagem e tamanho máximo de cinco urls de imagem. Não é possível que diferentes livros tenham a mesma url da imagem
 
 - title: Tamanho máximo de 255 caracteres
 
@@ -284,7 +284,7 @@ Retorna pedidos de um usuário:
 
 - numberOfYears: Número mínimo de zero anos e número máximo de 120 anos
 
-- isbn: Tamanho fixo de 13 dígitos
+- isbn: Tamanho fixo de 13 dígitos. Não é possível que dois livros tenham o mesmo isbn
 
 - bookLanguage: Um, dois e três são os únicos valores suportados
 
@@ -319,4 +319,4 @@ Retorna pedidos de um usuário:
   - bookId: É obrigatório o bookId
   - quantity: Valor mínimo de um e valor máximo de 50
 
-- paymentMethodId: Um, dois e três são os únicos números suportados
+- paymentMethodId: Um, dois e três são os únicos valores suportados
