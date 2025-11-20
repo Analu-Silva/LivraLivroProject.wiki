@@ -52,7 +52,7 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 Cadastro:
 - http://localhost:8765/auth/signup (POST)
-  - Campos: name, email, password, phoneNumber, cpf, dateOfBirth, 
+  - Campos: name, email, password, phoneNumber, cpf, dateOfBirth, userImageUrl, userGenreId e description
 
 Login:
 - http://localhost:8765/auth/signin (POST)
@@ -94,10 +94,6 @@ Retorna (algumas) informações do cadastro:
 
 ---
 
-Cadastra Detalhes (informações do perfil):
-- http://localhost:8765/ws/profile/{id-usuário}/details (POST)
-  - Campos: userImageUrl, userGenreId, description
-
 Atualiza Detalhes (informações do perfil):
 - http://localhost:8765/ws/profile/{id-usuário}/details (PATCH)
   - Campos: userImageUrl e/ou userGenreId e/ou description
@@ -116,13 +112,13 @@ Retorna lista de vendedores:
 
 Cadastra livro:
 - http://localhost:8765/ws/books (POST)
-  - Campos:imagesUrl, title, price, currency, numberOfPages, genresId, bookConditionId, numberOfYears, isbn, bookLanguageId, publisher, stock, author, description
+  - Campos: imagesUrl, title, price, currency, numberOfPages, genresId, bookConditionId, numberOfYears, isbn, bookLanguageId, publisher, stock, author, description
 
     **OBS:** imagesUrl é um array de strings e genresId é um array de números
 
 Atualiza livro:
 - http://localhost:8765/ws/books/{id-livro} (PATCH)
-  - Campos:imagesUrl e/ou title e/ou price e/ou currency e/ou numberOfPages e/ou genresId e/ou bookConditionId e/ou numberOfYears e/ou isbn e/ou bookLanguageId e/ou publisher e/ou stock e/ou author e/ou description
+  - Campos: imagesUrl e/ou title e/ou price e/ou currency e/ou numberOfPages e/ou genresId e/ou bookConditionId e/ou numberOfYears e/ou isbn e/ou bookLanguageId e/ou publisher e/ou stock e/ou author e/ou description
 
     **OBS:** imagesUrl é um array de strings e genresId é um array de números
 
