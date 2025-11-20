@@ -6,17 +6,17 @@ Esta seção descreve o funcionamento do backend, incluindo a integração exter
 
 #### Microsserviços:
 
-- Auth-service
-- User-service
-- Discovery-service
-- Gateway-service
-- Config-service
-- Greeting-service
-- Book-service
-- Currency-service
-- Wishlist-service
-- Cart-service
-- Order-service
+- Auth-service 8900
+- User-service 8400
+- Discovery-service 8761
+- Gateway-service 8765
+- Config-service 8888
+- Greeting-service 8080
+- Book-service 8000
+- Currency-service 8100
+- Wishlist-service 8011
+- Cart-service 8010
+- Order-service 8200
 
 #### Contexto Geral:
 
@@ -52,7 +52,7 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 Cadastro:
 - http://localhost:8765/auth/signup (POST)
-  - Campos: name, email, password, phoneNumber, cpf e dateOfBirth
+  - Campos: name, email, password, phoneNumber, cpf, dateOfBirth, 
 
 Login:
 - http://localhost:8765/auth/signin (POST)
