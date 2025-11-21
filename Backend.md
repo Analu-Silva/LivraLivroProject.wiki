@@ -226,6 +226,8 @@ Retorna pedidos de um usuário:
 - Por padrão, o usuário ao se cadastrar é type 1, apenas se for admin que então o type é 0
 - No cadastro do usuário, name, phoneNumber, cpf, dateOfBirth, userImageUrl, userGenreId e description são direcionados para user-service, onde as informações são verificadas e a possível persistência no banco de dados
 
+&nbsp; 
+
 #### User-service
 
 - User-service concentra a maioria das informações sobre o usuário, como algumas informações de cadastro, informações de perfil e endereço
@@ -237,6 +239,8 @@ Tabela que relaciona o userGenreId (Id do gênero do usuário) com seu respectiv
 | 1           | Masculino            |
 | 2           | Feminino             |
 | 3           | Prefiro não Informar |
+
+&nbsp;
 
 #### Book-service
 
@@ -279,26 +283,38 @@ Tabela que relaciona o languageId (Id da linguagem do livro) com seu respectivo 
 | 2           | Inglês               |
 | 3           | Espanhol             |
 
+&nbsp;
+
 #### Currency-service
 
 - Reponsável por converter um valor de uma moeda para outra. Primeiramente, o currency-service tenta buscar no Banco Central, caso não consiga, ele utiliza as conversões registradas no banco de dados local
 
+&nbsp;
+
 #### Discovery-service
 
 - Serviço de descoberta, é usado o Eureka para permitir que os microsserviços possam se registrar 
+
+&nbsp;
 
 #### Gateway-service
 
 - O gateway controla as rotas para chegarem até os serviços. É ele, por exemplo, que vai deixar ou não o usuário acessar um serviço com uma rota 
 protegida
 
+&nbsp;
+
 #### Config-service
 
 - Serviço que permite obter informações sobre a aplicação. O actuator disponibiliza muitos endpoints que permitem monitoramento da API
 
+&nbsp;
+
 #### Greeting-service
 
 - Apenas o microsserviço que utilizamos para relembrar conceitos da contrução de API usando Spring Boot
+
+&nbsp;
 
 #### Wishlist-service
 
@@ -308,9 +324,13 @@ protegida
 
 - Cada item da wishlist armazena o bookId, os dados completos do livro obtidos do book-service, além do preço original e do preço convertido quando aplicado.
 
+&nbsp;
+
 #### Cart-service
 
 - O carrinho contém uma lista de CartItemEntity, e cada item armazena o bookId, a quantidade selecionada (quantity), além dos valores calculados como price, convertedPrice e totalForItem.
+
+&nbsp;
 
 #### Order-service
 
@@ -325,7 +345,6 @@ Tabela que relaciona o paymentMethodId (Id do método de pagamento do pedido) co
 | 1               | PIX        |
 | 2               | Cartão     |
 | 3               | Boleto     |
-
 
 ---
 
