@@ -298,7 +298,7 @@ protegida
 
 #### Greeting-service
 
-- Apenas o microsserviço que utilizamos para relembrar conceitos de contrução de API usando Spring Boot
+- Apenas o microsserviço que utilizamos para relembrar conceitos da contrução de API usando Spring Boot
 
 #### Wishlist-service
 
