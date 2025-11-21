@@ -190,31 +190,31 @@ Retorna pedidos de um usuário:
 
 ### 🔍 **Detalhamento**
 
-#### 🪪 Auth-service
+#### Auth-service
 
 &nbsp;
 
-#### 👤 User-service
+#### User-service
 
 &nbsp;
 
-#### 📚 Book-service
+#### Book-service
 
 &nbsp;
 
-#### 🪙 Currency-service
+#### Currency-service
 
 &nbsp;
 
-#### 🎁 Wishlist-service (Sua parte Pedro)
+#### Wishlist-service (Sua parte Pedro)
 
 &nbsp;
 
-#### 🛒 Cart-service (Sua parte Pedro)
+#### Cart-service (Sua parte Pedro)
 
 &nbsp;
 
-#### 🧾 Order-service
+#### Order-service
 
 ---
 
@@ -222,7 +222,7 @@ Retorna pedidos de um usuário:
 
 **OBS:** Nos endpoints PATCH não há necessidade de passar todos os parâmetros, apenas os que forem necessários para a mudança. Ao contrário do método POST, que via de regra os campos são obrigatórios. Os campos que não são obrigatórios nem mesmo no POST, serão sinalizados
 
-#### 🪪 Auth-service
+#### Auth-service
 
 - email: Tamanho máximo de 254 caracteres. Tem q ser um e-mail válido pela regex do @Email do spring validation e outra regex para o e-mail. Além disso, não é possível que mais de um usuário tenha o mesmo e-mail
 
@@ -230,7 +230,7 @@ Retorna pedidos de um usuário:
 
 &nbsp;
 
-#### 👤 User-service
+#### User-service
 
 - name: Tamanho mínimo de três caracteres e máximo de 255 caracteres
 
@@ -262,7 +262,7 @@ Retorna pedidos de um usuário:
 
 &nbsp;
 
-#### 📚 Book-service
+#### Book-service
 
 - imagesUrl: Tamanho mínimo de uma url para imagem e tamanho máximo de cinco urls de imagem. Não é possível que diferentes livros tenham a mesma url da imagem
 
@@ -294,13 +294,13 @@ Retorna pedidos de um usuário:
 
 &nbsp;
 
-#### 🪙 Currency-service
+#### Currency-service
 
 - Tipos de moedas devem estar presentes na cotação do Banco Central ou estarem entre conversões disponíveis no banco de dados 
 
 &nbsp;
 
-#### 🎁 Wishlist-service (Sua parte Pedro)
+#### Wishlist-service (Sua parte Pedro)
 
 &nbsp;
 
@@ -308,7 +308,7 @@ Retorna pedidos de um usuário:
 
 &nbsp;
 
-#### 🧾 Order-service
+#### Order-service
 
 - items: É necessário ter ao menos um item para fazer o pedido
 
