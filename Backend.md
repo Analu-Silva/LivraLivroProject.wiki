@@ -190,8 +190,6 @@ Retorna pedidos de um usuário:
 - Por padrão, o usuário ao se cadastrar é type 1, apenas se for admin que então o type é 0
 - No cadastro do usuário, name, phoneNumber, cpf, dateOfBirth, userImageUrl, userGenreId e description são direcionados para user-service, onde as informações são verificadas e a possível persistência no banco de dados
 
-&nbsp;
-
 #### User-service
 
 &nbsp;
