@@ -314,7 +314,9 @@ protegida
 
 #### Order-service
 
-- O order-service é responsável pelos pedidos já finalizados de um cliente. Nele, informações como o bookId, quantidade e método e pagamento são registrados. 
+- O order-service é responsável pelos pedidos já finalizados de um cliente. Nele, informações como o bookId, quantidade e método e pagamento são registrados
+
+- O campo items tem um array de objetos, cada objeto seria o bookId e a quantidade. E também é necessário cadastrar o método do pagamento
 
 Tabela que relaciona o paymentMethodId (Id do método de pagamento do pedido) com seu respectivo nome:
 
