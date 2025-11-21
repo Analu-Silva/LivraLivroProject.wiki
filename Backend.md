@@ -177,7 +177,7 @@ Remove livro da wishlist pelo ID do livro:
 - http://localhost:8765/ws/wishlist/items/book/{bookID} (DELETE)
 
 Remove todos os itens da wishlist:
-- http://localhost:8765/ws/wishlist (DELETE)
+- http://localhost:8765/ws/wishlist/clear (DELETE)
 
 &nbsp;
 
