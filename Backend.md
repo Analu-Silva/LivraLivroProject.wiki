@@ -190,7 +190,15 @@ Retorna pedidos de um usuário:
 
 ### 🔍 **Detalhamento**
 
+**OBS:** Auth, user, book, order, wishlist e cart-service utilizam lançamento de exceções personalizadas, retornando um json quando acontece um erro
+
 #### Auth-service
+
+- Usa-se token JWT, retornando apenas quando o usuário faz login, para o acesso de rotas protegidas
+- A senha é criptografada antes de ser persistida no banco de dados
+- Email, password e type são registrados no banco de dados do auth-service
+- Por padrão, o usuário ao se cadastrar é type 1, apenas se for admin que então o type é 0
+- No cadastro do usuário, name, phoneNumber, cpf, dateOfBirth, userImageUrl, userGenreId e description são direcionados para user-service, onde as informações são verificadas e a possível persistência no banco de dados
 
 &nbsp;
 
