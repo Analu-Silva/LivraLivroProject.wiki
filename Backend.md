@@ -230,7 +230,7 @@ Retorna pedidos de um usuário:
 
 - User-service concentra a maioria das informações sobre o usuário, como algumas informações de cadastro, informações de perfil e endereço
 
-Tabela que relaciona o userGenreId com seu respectivo nome:
+Tabela que relaciona o userGenreId (Id do gênero do usuário) com seu respectivo nome:
 
 | userGenreId | genre                |
 |:-----------:|:---------------------|
@@ -240,21 +240,37 @@ Tabela que relaciona o userGenreId com seu respectivo nome:
 
 #### Book-service
 
--
--
+- Book-service concentra todas as informações sobre o livro
+- Ao buscar por um livro, o book-service se comunica com o currency-service para obter a cotação da moeda correspondente
 
-Tabela que relaciona o userGenreId com seu respectivo nome:
+Tabela que relaciona o genreId (Id do gênero literário) com seu respectivo nome:
 
 | genreId     | genre                |
 |:-----------:|:---------------------|
-| 1           | Masculino            |
-| 2           | Feminino             |
-| 3           | Prefiro não Informar |
-| 3           | Prefiro não Informar |
-| 3           | Prefiro não Informar |
-| 3           | Prefiro não Informar |
-| 3           | Prefiro não Informar |
-| 3           | Prefiro não Informar |
+| 1           | Acadêmicos           |
+| 2           | Ação                 |
+| 3           | Autoajuda            |
+| 4           | Aventura             |
+| 5           | Biografia            |
+| 6           | Ciência              |
+| 7           | Contos               |
+| 8           | Crônicas             |
+| 9           | Drama                |
+| 10          | Fantasia             |
+| 11          | Ficção               |
+| 12          | Mistério             |
+| 13          | Poesia               |
+| 14          | Romance              |
+| 15          | Suspense             |
+| 16          | Terror               |
+
+Tabela que relaciona o languageId (Id da linguagem do livro) com seu respectivo nome:
+
+| languageId  | language             |
+|:-----------:|:---------------------|
+| 1           | Português            |
+| 2           | Inglês               |
+| 3           | Espanhol             |
 
 #### Currency-service
 
