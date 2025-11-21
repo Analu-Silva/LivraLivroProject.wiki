@@ -40,7 +40,7 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 - O wishlist-service é responsável por gerenciar a lista de desejos do usuário, armazenando livros que o usuário tem interesse em comprar
 
-- O cart-service é responsável por administrar o carrinho de compras do usuário.
+- O cart-service é responsável por administrar o carrinho de compras do usuário
 
 - O order-service é responsável pelo registro dos pedidos já finalizados
 
