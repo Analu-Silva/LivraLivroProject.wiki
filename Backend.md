@@ -233,7 +233,7 @@ Retorna pedidos de um usuário:
 Tabela que relaciona o userGenreId (Id do gênero do usuário) com seu respectivo nome:
 
 | userGenreId | genre                |
-|:-----------:|:---------------------|
+|:------------|:---------------------|
 | 1           | Masculino            |
 | 2           | Feminino             |
 | 3           | Prefiro não Informar |
@@ -246,7 +246,7 @@ Tabela que relaciona o userGenreId (Id do gênero do usuário) com seu respectiv
 Tabela que relaciona o genreId (Id do gênero literário) com seu respectivo nome:
 
 | genreId     | genre                |
-|:-----------:|:---------------------|
+|:------------|:---------------------|
 | 1           | Acadêmicos           |
 | 2           | Ação                 |
 | 3           | Autoajuda            |
@@ -274,7 +274,7 @@ Tabela que relaciona o conditionId (Id da candição do livro) com seu respectiv
 Tabela que relaciona o languageId (Id da linguagem do livro) com seu respectivo nome:
 
 | languageId  | language             |
-|:-----------:|:---------------------|
+|:------------|:---------------------|
 | 1           | Português            |
 | 2           | Inglês               |
 | 3           | Espanhol             |
