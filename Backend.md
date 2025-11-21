@@ -83,8 +83,6 @@ Atualiza endereço:
 Retorna endereço:
 - http://localhost:8765/ws/profile/{id-usuário}/address (GET)
 
----
-
 Atualiza (algumas) informações do cadastro:
 - http://localhost:8765/ws/profile/{id-usuário}/info (PATCH)
   - Campos: name e/ou phoneNumber e/ou dateOfBirth
@@ -92,16 +90,12 @@ Atualiza (algumas) informações do cadastro:
 Retorna (algumas) informações do cadastro:
 - http://localhost:8765/ws/profile/{id-usuário}/info (GET)
 
----
-
 Atualiza Detalhes (informações do perfil):
 - http://localhost:8765/ws/profile/{id-usuário}/details (PATCH)
   - Campos: userImageUrl e/ou userGenreId e/ou description
 
 Retorna Detalhes (informações do perfil):
 - http://localhost:8765/ws/profile/{id-usuário}/details (GET)
-
----
 
 Retorna lista de vendedores:
 - http://localhost:8765/profile/sellers (GET)
@@ -148,8 +142,6 @@ Pesquisa o nome do livro:
 
 Retorna informações do livro por id (mas não tem conversão de moeda):
 - http://localhost:8765/books/noconverter/{id-livro} (GET)
-
----
 
 Deleta Livro:
 - http://localhost:8765/ws/books/{id-livro} (DELETE)
