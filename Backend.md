@@ -410,7 +410,7 @@ Tabela que relaciona o paymentMethodId (Id do método de pagamento do pedido) co
 
 - numberOfYears: Número mínimo de zero anos e número máximo de 120 anos
 
-- isbn: Tamanho fixo de 13 dígitos. Não é possível que dois livros tenham o mesmo isbn
+- isbn: Tamanho fixo de 13 dígitos
 
 - bookLanguage: Um, dois e três são os únicos valores suportados
 
