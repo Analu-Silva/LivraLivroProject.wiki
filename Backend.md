@@ -4,7 +4,7 @@ Esta seção descreve o funcionamento do backend, incluindo a integração exter
 
 ### ⚙️ **Funcionamento Geral**
 
-#### ** Microsserviços **:
+#### **Microsserviços**:
 
 - Auth-service 8900
 - User-service 8400
@@ -18,7 +18,7 @@ Esta seção descreve o funcionamento do backend, incluindo a integração exter
 - Cart-service 8010
 - Order-service 8200
 
-#### ** Contexto Geral **:
+#### **Contexto Geral**:
 
 O sistema desenvolvido é uma API de um marketplace de livros
 
