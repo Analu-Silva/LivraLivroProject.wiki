@@ -312,7 +312,7 @@ Retorna pedidos de um usuário:
 
 &nbsp;
 
-#### 🛒 Cart-service (Sua parte Pedro)
+#### Cart-service (Sua parte Pedro)
 
 &nbsp;
 
