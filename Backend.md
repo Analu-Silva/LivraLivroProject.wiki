@@ -38,9 +38,9 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 - O currency-service é responsável pela conversão de moedas consultando a API do Banco Central e, caso não funcione, as conversões definidas no banco de dados do currency-service
 
-- Sua parte Pedro
+- O wishlist-service é responsável por gerenciar a lista de desejos do usuário, armazenando livros que o usuário tem interesse em comprar
 
-- Sua parte Pedro
+- O cart-service é responsável por administrar o carrinho de compras do usuário.
 
 - O order-service é responsável pelo registro dos pedidos já finalizados
 
@@ -155,11 +155,49 @@ Converte valor de uma moeda para a outra:
 
 &nbsp;
 
-#### Wishlist-service (Sua parte Pedro)
+#### Wishlist-service
+
+Retorna a wishlist completa do usuário:
+- http://localhost:8765/ws/wishlist/ (GET)
+
+Retorna os livros da wishlist com paginação:
+- http://localhost:8765/ws/wishlist/items?page=0&size=10&sort=id,asc&currency={moeda} (GET)
+
+Verifica se um livro está na wishlist:
+- http://localhost:8765/ws/wishlist/check/{{bookId}} (GET)
+
+Adiciona um livro na wishlist:
+- http://localhost:8765/ws/wishlist/items (POST)
+  - Campos: bookId
+
+Remove livro da wishlist pelo ID do item:
+- http://localhost:8765/ws/wishlist/items/{itemID} (DELETE)
+
+Remove livro da wishlist pelo ID do livro:
+- http://localhost:8765/ws/wishlist/items/book/{bookID} (DELETE)
+
+Remove todos os itens da wishlist:
+- http://localhost:8765/ws/wishlist (DELETE)
 
 &nbsp;
 
-#### Cart-service (Sua parte Pedro)
+#### Cart-service
+
+Retorna o carrinho completo do usuário:
+- http://localhost:8765/ws/cart?targetCurrency={moeda} (GET)
+
+Adiciona um item ao carrinho:
+- http://localhost:8765/ws/cart/items (POST)
+  - Campos: bookId, quantity
+
+Atualiza quantidade do item:
+- http://localhost:8765/ws/cart/items/{itemID}?quantity={quantidade}
+
+Remove item do carrinho:
+- http://localhost:8765/ws/cart/items/{itemID}
+
+Esvaziar carrinho:
+- http://localhost:8765/ws/cart
 
 &nbsp;
 
@@ -202,9 +240,21 @@ Retorna pedidos de um usuário:
 
 #### Greeting-service
 
-#### Wishlist-service (Sua parte Pedro)
+#### Wishlist-service
 
-#### Cart-service (Sua parte Pedro)
+- Cada usuário possui uma única wishlist
+
+- A wishlist contém uma lista de WishlistItemEntity, cada uma representando um livro
+
+- Cada item da wishlist armazena o bookId, os dados completos do livro obtidos do book-service, além do preço original e do preço convertido quando aplicado.
+
+&nbsp;
+
+#### Cart-service
+
+- O carrinho contém uma lista de CartItemEntity, e cada item armazena o bookId, a quantidade selecionada (quantity), além dos valores calculados como price, convertedPrice e totalForItem.
+
+&nbsp;
 
 #### Order-service
 
@@ -292,11 +342,35 @@ Retorna pedidos de um usuário:
 
 &nbsp;
 
-#### Wishlist-service (Sua parte Pedro)
+#### Wishlist-service
+
+- campos obrigatórios: bookId
+
+- não é possível adicionar o mesmo livro mais de uma vez
+
+- erro se tentar remover um item inexistente
+
+- se tentar acessar detalhes de um livro e o book-service estiver offline retorna o item sem detalhes, mas não quebra a resposta
+
+- a conversão de moeda exige moeda válida e book.price não nulo
+
+- a wishlist sempre existe para o usuário mesmo vazia.
 
 &nbsp;
 
-#### Cart-service (Sua parte Pedro)
+#### Cart-service
+
+- campos obrigatórios: bookId e quantity
+
+- quantity: mínimo 1, máximo 50
+
+- não permite itens com bookId inexistente
+
+- não permite quantidade negativa
+
+- ao converter moeda: origem = moeda do livro, e destino = moeda da requisição
+
+- se o currency-service falhar o item é retornado sem convertedPrice, mas não quebra o carrinho.
 
 &nbsp;
 
