@@ -240,6 +240,22 @@ Tabela que relaciona o userGenreId com seu respectivo nome:
 
 #### Book-service
 
+-
+-
+
+Tabela que relaciona o userGenreId com seu respectivo nome:
+
+| genreId     | genre                |
+|:-----------:|:---------------------|
+| 1           | Masculino            |
+| 2           | Feminino             |
+| 3           | Prefiro não Informar |
+| 3           | Prefiro não Informar |
+| 3           | Prefiro não Informar |
+| 3           | Prefiro não Informar |
+| 3           | Prefiro não Informar |
+| 3           | Prefiro não Informar |
+
 #### Currency-service
 
 #### Discovery-service
