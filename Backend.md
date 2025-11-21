@@ -190,23 +190,21 @@ Retorna pedidos de um usuário:
 
 #### User-service
 
-&nbsp;
-
 #### Book-service
-
-&nbsp;
 
 #### Currency-service
 
-&nbsp;
+#### Discovery-service
+
+#### Gateway-service
+
+#### Config-service
+
+#### Greeting-service
 
 #### Wishlist-service (Sua parte Pedro)
 
-&nbsp;
-
 #### Cart-service (Sua parte Pedro)
-
-&nbsp;
 
 #### Order-service
 
