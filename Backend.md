@@ -281,13 +281,24 @@ Tabela que relaciona o languageId (Id da linguagem do livro) com seu respectivo 
 
 #### Currency-service
 
+- Reponsável por converter um valor de uma moeda para outra. Primeiramente, o currency-service tenta buscar no Banco Central, caso não consiga, ele utiliza as conversões registradas no banco de dados local
+
 #### Discovery-service
+
+- Serviço de descoberta, é usado o Eureka para permitir que os microsserviços possam se registrar 
 
 #### Gateway-service
 
+- O gateway controla as rotas para chegarem até os serviços. É ele, por exemplo, que vai deixar ou não o usuário acessar um serviço com uma rota 
+protegida
+
 #### Config-service
 
+- Serviço que permite obter informações sobre a aplicação. O actuator disponibiliza muitos endpoints que permitem monitoramento da API
+
 #### Greeting-service
+
+- Apenas o microsserviço que utilizamos para relembrar conceitos de contrução de API usando Spring Boot
 
 #### Wishlist-service
 
@@ -297,15 +308,22 @@ Tabela que relaciona o languageId (Id da linguagem do livro) com seu respectivo 
 
 - Cada item da wishlist armazena o bookId, os dados completos do livro obtidos do book-service, além do preço original e do preço convertido quando aplicado.
 
-&nbsp;
-
 #### Cart-service
 
 - O carrinho contém uma lista de CartItemEntity, e cada item armazena o bookId, a quantidade selecionada (quantity), além dos valores calculados como price, convertedPrice e totalForItem.
 
-&nbsp;
-
 #### Order-service
+
+- O order-service é responsável pelos pedidos já finalizados de um cliente. Nele, informações como o bookId, quantidade e método e pagamento são registrados. 
+
+Tabela que relaciona o paymentMethodId (Id do método de pagamento do pedido) com seu respectivo nome:
+
+| paymentMethodId | method     |
+|:----------------|:-----------|
+| 1               | PIX        |
+| 2               | Cartão     |
+| 3               | Boleto     |
+
 
 ---
 
