@@ -238,7 +238,7 @@ Retorna pedidos de um usuário:
 
 - phoneNumber: Tamanho fixo de 11 dígitos
 
-- dateOfBirth: A idade do usuário não pode ultrapassar 120 anos
+- dateOfBirth: A idade do usuário deve ser superior a 12 anos e não pode ultrapassar 120 anos
 
 - userImageUrl: Tamanho máximo da url de 2048 caracteres (Não é obrigatório)
 
