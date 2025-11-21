@@ -116,8 +116,6 @@ Atualiza livro:
 
     **OBS:** imagesUrl é um array de strings e genresId é um array de números
 
----
-
 Retorna informações por id do livro
 - http://localhost:8765/books/{id-livro}/BRL (GET)
 
