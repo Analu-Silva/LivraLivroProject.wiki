@@ -230,7 +230,7 @@ Retorna pedidos de um usuário:
 
 - User-service concentra a maioria das informações sobre o usuário, como algumas informações de cadastro, informações de perfil e endereço
 
-Tabela que relaciona o userGenreId com seu respectivo nome
+Tabela que relaciona o userGenreId com seu respectivo nome:
 
 | userGenreId | genre                |
 |:-----------:|:---------------------|
