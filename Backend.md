@@ -264,6 +264,13 @@ Tabela que relaciona o genreId (Id do gênero literário) com seu respectivo nom
 | 15          | Suspense             |
 | 16          | Terror               |
 
+Tabela que relaciona o conditionId (Id da candição do livro) com seu respectivo nome:
+
+| conditionId | condition            |
+|:------------|:---------------------|
+| 1           | Novo                 |
+| 2           | Usado                |
+
 Tabela que relaciona o languageId (Id da linguagem do livro) com seu respectivo nome:
 
 | languageId  | language             |
