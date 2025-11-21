@@ -220,7 +220,7 @@ Retorna pedidos de um usuário:
 
 #### Auth-service
 
-- Usa-se token JWT, retornando apenas quando o usuário faz login, para o acesso de rotas protegidas
+- É usado token JWT, retornando apenas quando o usuário faz login, para o acesso de rotas protegidas
 - A senha é criptografada antes de ser persistida no banco de dados
 - Email, password e type são registrados no banco de dados do auth-service
 - Por padrão, o usuário ao se cadastrar é type 1, apenas se for admin que então o type é 0
