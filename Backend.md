@@ -48,7 +48,7 @@ O sistema desenvolvido é uma API de um marketplace de livros
 
 ### 🚪 **Endpoints**
 
-#### 🪪 Auth-service
+#### Auth-service
 
 Cadastro:
 - http://localhost:8765/auth/signup (POST)
@@ -70,7 +70,7 @@ Deleta conta:
 
 &nbsp;
 
-#### 👤 User-service
+#### User-service
 
 Cadastra endereço:
 - http://localhost:8765/ws/profile/{id-usuário}/address (POST)
@@ -108,7 +108,7 @@ Retorna lista de vendedores:
 
 &nbsp;
 
-#### 📚 Book-service
+#### Book-service
 
 Cadastra livro:
 - http://localhost:8765/ws/books (POST)
@@ -156,7 +156,7 @@ Deleta Livro:
 
 &nbsp;
 
-#### 🪙 Currency-service
+#### Currency-service
 
 **OBS:** Esse endpoint não vai ser utilizado fora da API, mas poderia
  
@@ -165,15 +165,15 @@ Converte valor de uma moeda para a outra:
 
 &nbsp;
 
-#### 🎁 Wishlist-service (Sua parte Pedro)
+#### Wishlist-service (Sua parte Pedro)
 
 &nbsp;
 
-#### 🛒 Cart-service (Sua parte Pedro)
+#### Cart-service (Sua parte Pedro)
 
 &nbsp;
 
-#### 🧾 Order-service
+#### Order-service
 
 Cadastra pedidos:
 
