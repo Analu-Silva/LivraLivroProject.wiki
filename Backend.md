@@ -354,7 +354,7 @@ Retorna pedidos de um usuário:
 
 - a conversão de moeda exige moeda válida e book.price não nulo
 
-- a wishlist sempre existe para o usuário mesmo vazia.
+- a wishlist sempre existe para o usuário mesmo vazia
 
 &nbsp;
 
@@ -370,7 +370,7 @@ Retorna pedidos de um usuário:
 
 - ao converter moeda: origem = moeda do livro, e destino = moeda da requisição
 
-- se o currency-service falhar o item é retornado sem convertedPrice, mas não quebra o carrinho.
+- se o currency-service falhar o item é retornado sem convertedPrice, mas não quebra o carrinho
 
 &nbsp;
 
