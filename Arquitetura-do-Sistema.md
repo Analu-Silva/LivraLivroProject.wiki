@@ -52,7 +52,7 @@ As principais telas incluem:
 
 📲 LoginScreen / RegisterScreen
 
-O app envia requisições HTTP para o backend usando **Axios**, sempre através do **API Gateway**.
+O app envia requisições HTTP para o backend utilizando a **Fetch API**, sempre através do **API Gateway**.
 
 ---
 
@@ -133,7 +133,7 @@ Cada pasta representa um microserviço independente, com responsabilidade própr
 
 🚀 Expo
 
-🔗 Axios
+🌐 Fetch API
 
 🎯 Context API / React Hooks
 
@@ -149,6 +149,6 @@ Cada pasta representa um microserviço independente, com responsabilidade própr
 
 ### **Banco de Dados**
 
-🐘 PostgreSQL 
+🐘 PostgreSQL
 
 Cada microserviço pode possuir seu próprio banco de dados (padrão de **microservices**).
