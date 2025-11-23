@@ -191,13 +191,13 @@ Adiciona um item ao carrinho:
   - Campos: bookId, quantity
 
 Atualiza quantidade do item:
-- http://localhost:8765/ws/cart/items/{itemID}?quantity={quantidade}
+- http://localhost:8765/ws/cart/items/{itemID}?quantity={quantidade} (PATCH)
 
 Remove item do carrinho:
-- http://localhost:8765/ws/cart/items/{itemID}
+- http://localhost:8765/ws/cart/items/{itemID} (DELETE)
 
 Esvaziar carrinho:
-- http://localhost:8765/ws/cart
+- http://localhost:8765/ws/cart (DELETE)
 
 &nbsp;
 
