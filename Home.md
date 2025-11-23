@@ -1,8 +1,5 @@
+## Bem-vindo(a) à Wiki do projeto!
 
-
-# LivraLivro 
-
-Bem-vindo(a) à Wiki do projeto!
 Aqui você encontrará toda a documentação do LivraLivro, uma plataforma criada para facilitar a compra e venda de livros usados, oferecendo uma experiência clara, organizada e acolhedora para quem deseja entender ou contribuir com o desenvolvimento.
 
 ---
