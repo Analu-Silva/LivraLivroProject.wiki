@@ -12,6 +12,7 @@ O **LivraLivro** é um aplicativo mobile desenvolvido para facilitar a **compra 
 
 * Exibe livros separados por categorias, como "Terror" e "Romance".
 * Contém barra de busca para pesquisa.
+* Contém um ícone de bandeira, nele você pode transitar os preços entre reais ou dólares.
 * Filtros e ordenação por:
 
   * Gênero
